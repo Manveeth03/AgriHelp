@@ -1,0 +1,11 @@
+[
+    {
+        "id": 1,
+        "crop": "papaya",
+        "question": "How frequently should I irrigate papaya?",
+        "reference_answer": "The guide recommends irrigation after planting and subsequently once a week.",
+        "source": "HORTICULTURE.pdf",
+        "pdf_page": 47,
+        "relevant_chunk_ids": [829, 830]
+    }
+]
